@@ -1,0 +1,5 @@
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\BoucleFor\BoucleFor\bin\Debug\BoucleFor.exe.config
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\BoucleFor\BoucleFor\bin\Debug\BoucleFor.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\BoucleFor\BoucleFor\bin\Debug\BoucleFor.pdb
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\BoucleFor\BoucleFor\obj\Debug\BoucleFor.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\BoucleFor\BoucleFor\obj\Debug\BoucleFor.pdb

@@ -1,0 +1,9 @@
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulaireSomme\FormulaireSomme\bin\Debug\FormulaireSomme.exe.config
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulaireSomme\FormulaireSomme\bin\Debug\FormulaireSomme.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulaireSomme\FormulaireSomme\bin\Debug\FormulaireSomme.pdb
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulaireSomme\FormulaireSomme\obj\Debug\FormulaireSomme.csprojResolveAssemblyReference.cache
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulaireSomme\FormulaireSomme\obj\Debug\FormulaireSomme.Form1.resources
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulaireSomme\FormulaireSomme\obj\Debug\FormulaireSomme.Properties.Resources.resources
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulaireSomme\FormulaireSomme\obj\Debug\FormulaireSomme.csproj.GenerateResource.Cache
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulaireSomme\FormulaireSomme\obj\Debug\FormulaireSomme.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulaireSomme\FormulaireSomme\obj\Debug\FormulaireSomme.pdb

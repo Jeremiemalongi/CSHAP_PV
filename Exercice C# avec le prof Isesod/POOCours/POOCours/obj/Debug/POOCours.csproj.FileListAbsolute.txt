@@ -1,0 +1,8 @@
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\POOCours\POOCours\bin\Debug\POOCours.exe.config
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\POOCours\POOCours\bin\Debug\POOCours.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\POOCours\POOCours\bin\Debug\POOCours.pdb
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\POOCours\POOCours\obj\Debug\POOCours.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\POOCours\POOCours\obj\Debug\POOCours.pdb
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\POOCours\POOCours\obj\Debug\POOCours.csproj.AssemblyReference.cache
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\POOCours\POOCours\obj\Debug\POOCours.exe.config
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\POOCours\POOCours\obj\Debug\POOCours.csproj.CoreCompileInputs.cache

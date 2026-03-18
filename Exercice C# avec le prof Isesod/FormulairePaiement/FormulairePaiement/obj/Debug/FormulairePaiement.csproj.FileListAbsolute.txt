@@ -1,0 +1,22 @@
+C:\Users\lenovo\Desktop\projet\FormulairePaiement\FormulairePaiement\bin\Debug\FormulairePaiement.exe.config
+C:\Users\lenovo\Desktop\projet\FormulairePaiement\FormulairePaiement\bin\Debug\FormulairePaiement.exe
+C:\Users\lenovo\Desktop\projet\FormulairePaiement\FormulairePaiement\bin\Debug\FormulairePaiement.pdb
+C:\Users\lenovo\Desktop\projet\FormulairePaiement\FormulairePaiement\obj\Debug\FormulairePaiement.csprojResolveAssemblyReference.cache
+C:\Users\lenovo\Desktop\projet\FormulairePaiement\FormulairePaiement\obj\Debug\FormulairePaiement.Form1.resources
+C:\Users\lenovo\Desktop\projet\FormulairePaiement\FormulairePaiement\obj\Debug\FormulairePaiement.Properties.Resources.resources
+C:\Users\lenovo\Desktop\projet\FormulairePaiement\FormulairePaiement\obj\Debug\FormulairePaiement.csproj.GenerateResource.Cache
+C:\Users\lenovo\Desktop\projet\FormulairePaiement\FormulairePaiement\obj\Debug\FormulairePaiement.exe
+C:\Users\lenovo\Desktop\projet\FormulairePaiement\FormulairePaiement\obj\Debug\FormulairePaiement.pdb
+C:\Users\lenovo\Desktop\projet\FormulairePaiement\FormulairePaiement\obj\Debug\FormulairePaiement.FrnEtudiant.resources
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulairePaiement\FormulairePaiement\bin\Debug\FormulairePaiement.exe.config
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulairePaiement\FormulairePaiement\obj\Debug\FormulairePaiement.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulairePaiement\FormulairePaiement\obj\Debug\FormulairePaiement.pdb
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulairePaiement\FormulairePaiement\obj\Debug\FormulairePaiement.csprojResolveAssemblyReference.cache
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulairePaiement\FormulairePaiement\obj\Debug\FormulairePaiement.Form1.resources
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulairePaiement\FormulairePaiement\obj\Debug\FormulairePaiement.FrnEtudiant.resources
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulairePaiement\FormulairePaiement\obj\Debug\FormulairePaiement.Properties.Resources.resources
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulairePaiement\FormulairePaiement\obj\Debug\FormulairePaiement.csproj.GenerateResource.Cache
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulairePaiement\FormulairePaiement\bin\Debug\FormulairePaiement.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulairePaiement\FormulairePaiement\bin\Debug\FormulairePaiement.pdb
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulairePaiement\FormulairePaiement\obj\Debug\FormulairePaiement.frnPaiement.resources
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FormulairePaiement\FormulairePaiement\obj\Debug\FormulairePaiement.frmSituation.resources

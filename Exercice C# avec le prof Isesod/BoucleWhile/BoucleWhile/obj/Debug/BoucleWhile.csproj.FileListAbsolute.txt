@@ -1,0 +1,5 @@
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\BoucleWhile\BoucleWhile\bin\Debug\BoucleWhile.exe.config
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\BoucleWhile\BoucleWhile\bin\Debug\BoucleWhile.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\BoucleWhile\BoucleWhile\bin\Debug\BoucleWhile.pdb
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\BoucleWhile\BoucleWhile\obj\Debug\BoucleWhile.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\BoucleWhile\BoucleWhile\obj\Debug\BoucleWhile.pdb

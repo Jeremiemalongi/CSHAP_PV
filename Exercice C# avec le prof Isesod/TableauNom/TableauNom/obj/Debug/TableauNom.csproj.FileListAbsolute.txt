@@ -1,0 +1,6 @@
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\TableauNom\TableauNom\bin\Debug\TableauNom.exe.config
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\TableauNom\TableauNom\obj\Debug\TableauNom.csprojResolveAssemblyReference.cache
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\TableauNom\TableauNom\bin\Debug\TableauNom.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\TableauNom\TableauNom\bin\Debug\TableauNom.pdb
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\TableauNom\TableauNom\obj\Debug\TableauNom.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\TableauNom\TableauNom\obj\Debug\TableauNom.pdb

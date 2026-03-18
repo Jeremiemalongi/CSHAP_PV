@@ -1,0 +1,5 @@
+D:\MES PROJECTS\P C#\SommeDeuxNombre\SommeDeuxNombre\bin\Debug\SommeDeuxNombre.dll
+D:\MES PROJECTS\P C#\SommeDeuxNombre\SommeDeuxNombre\bin\Debug\SommeDeuxNombre.pdb
+D:\MES PROJECTS\P C#\SommeDeuxNombre\SommeDeuxNombre\obj\Debug\SommeDeuxNombre.csprojResolveAssemblyReference.cache
+D:\MES PROJECTS\P C#\SommeDeuxNombre\SommeDeuxNombre\obj\Debug\SommeDeuxNombre.dll
+D:\MES PROJECTS\P C#\SommeDeuxNombre\SommeDeuxNombre\obj\Debug\SommeDeuxNombre.pdb

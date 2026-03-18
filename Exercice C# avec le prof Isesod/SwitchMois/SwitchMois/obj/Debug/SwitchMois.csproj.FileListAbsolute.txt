@@ -1,0 +1,6 @@
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\SwitchMois\SwitchMois\bin\Debug\SwitchMois.exe.config
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\SwitchMois\SwitchMois\bin\Debug\SwitchMois.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\SwitchMois\SwitchMois\bin\Debug\SwitchMois.pdb
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\SwitchMois\SwitchMois\obj\Debug\SwitchMois.csprojResolveAssemblyReference.cache
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\SwitchMois\SwitchMois\obj\Debug\SwitchMois.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\SwitchMois\SwitchMois\obj\Debug\SwitchMois.pdb

@@ -1,0 +1,6 @@
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\POOHeritage\POOHeritage\bin\Debug\POOHeritage.exe.config
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\POOHeritage\POOHeritage\bin\Debug\POOHeritage.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\POOHeritage\POOHeritage\bin\Debug\POOHeritage.pdb
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\POOHeritage\POOHeritage\obj\Debug\POOHeritage.csprojResolveAssemblyReference.cache
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\POOHeritage\POOHeritage\obj\Debug\POOHeritage.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\POOHeritage\POOHeritage\obj\Debug\POOHeritage.pdb

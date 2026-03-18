@@ -1,0 +1,6 @@
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\SaisiAnneeDeNaissance\SaisiAnneeDeNaissance\bin\Debug\SaisiAnneeDeNaissance.exe.config
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\SaisiAnneeDeNaissance\SaisiAnneeDeNaissance\bin\Debug\SaisiAnneeDeNaissance.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\SaisiAnneeDeNaissance\SaisiAnneeDeNaissance\bin\Debug\SaisiAnneeDeNaissance.pdb
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\SaisiAnneeDeNaissance\SaisiAnneeDeNaissance\obj\Debug\SaisiAnneeDeNaissance.csprojResolveAssemblyReference.cache
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\SaisiAnneeDeNaissance\SaisiAnneeDeNaissance\obj\Debug\SaisiAnneeDeNaissance.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\SaisiAnneeDeNaissance\SaisiAnneeDeNaissance\obj\Debug\SaisiAnneeDeNaissance.pdb

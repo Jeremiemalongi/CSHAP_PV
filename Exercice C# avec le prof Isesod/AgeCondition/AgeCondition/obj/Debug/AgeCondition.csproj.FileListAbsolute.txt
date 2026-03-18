@@ -1,0 +1,6 @@
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\AgeCondition\AgeCondition\bin\Debug\AgeCondition.exe.config
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\AgeCondition\AgeCondition\bin\Debug\AgeCondition.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\AgeCondition\AgeCondition\bin\Debug\AgeCondition.pdb
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\AgeCondition\AgeCondition\obj\Debug\AgeCondition.csprojResolveAssemblyReference.cache
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\AgeCondition\AgeCondition\obj\Debug\AgeCondition.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\AgeCondition\AgeCondition\obj\Debug\AgeCondition.pdb

@@ -1,0 +1,11 @@
+D:\MES PROJECTS\P C#\ConsommationModulo\ConsommationModulo\bin\Debug\ConsommationModulo.exe.config
+D:\MES PROJECTS\P C#\ConsommationModulo\ConsommationModulo\bin\Debug\ConsommationModulo.exe
+D:\MES PROJECTS\P C#\ConsommationModulo\ConsommationModulo\bin\Debug\ConsommationModulo.pdb
+D:\MES PROJECTS\P C#\ConsommationModulo\ConsommationModulo\bin\Debug\ModuloDeuxNombre.dll
+D:\MES PROJECTS\P C#\ConsommationModulo\ConsommationModulo\bin\Debug\ModuloDeuxNombre.pdb
+D:\MES PROJECTS\P C#\ConsommationModulo\ConsommationModulo\obj\Debug\ConsommationModulo.csprojResolveAssemblyReference.cache
+D:\MES PROJECTS\P C#\ConsommationModulo\ConsommationModulo\obj\Debug\ConsommationModulo.Form1.resources
+D:\MES PROJECTS\P C#\ConsommationModulo\ConsommationModulo\obj\Debug\ConsommationModulo.Properties.Resources.resources
+D:\MES PROJECTS\P C#\ConsommationModulo\ConsommationModulo\obj\Debug\ConsommationModulo.csproj.GenerateResource.Cache
+D:\MES PROJECTS\P C#\ConsommationModulo\ConsommationModulo\obj\Debug\ConsommationModulo.exe
+D:\MES PROJECTS\P C#\ConsommationModulo\ConsommationModulo\obj\Debug\ConsommationModulo.pdb

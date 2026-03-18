@@ -1,0 +1,6 @@
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FonctionSomme\FonctionSomme\bin\Debug\FonctionSomme.exe.config
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FonctionSomme\FonctionSomme\bin\Debug\FonctionSomme.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FonctionSomme\FonctionSomme\bin\Debug\FonctionSomme.pdb
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FonctionSomme\FonctionSomme\obj\Debug\FonctionSomme.csprojResolveAssemblyReference.cache
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FonctionSomme\FonctionSomme\obj\Debug\FonctionSomme.exe
+D:\MES PROJECTS\P C#\Exercice C# avec le prof Isesod\FonctionSomme\FonctionSomme\obj\Debug\FonctionSomme.pdb
